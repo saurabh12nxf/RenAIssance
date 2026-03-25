@@ -1,0 +1,54 @@
+# API Keys (NEVER commit these!)
+.env
+*.key
+*_key.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (don't commit large datasets)
+data/raw/*.pdf
+data/images/*.png
+data/images/*.jpg
+data/processed/*.png
+data/processed/*.jpg
+
+# Keep structure but not content
+!data/*/.gitkeep
+
+# Outputs
+outputs/*.txt
+outputs/*.json
+outputs/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model files
+*.pth
+*.pt
+*.onnx
+
+# Local installations
+poppler/
